@@ -76,7 +76,7 @@ Começo a faculdade no próximo ano e, até lá, sigo aprendendo na prática. Me
         <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white"/>
         <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white"/>
       </p>
-      <a href="https://github.com/EduardoConceicaoBa/COLE-AQUI-O-NOME-DO-REPO-COGNIFLUX">🔗 Ver repositório</a>
+      <a href="https://github.com/EduardoConceicaoBa/Cogniflux---TCC-">🔗 Ver repositório</a>
     </td>
     <td width="50%" valign="top">
       <h3>🍔 PrimeBurger Fidelity</h3>
