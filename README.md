@@ -1,10 +1,10 @@
 <!-- ===================== CABEÇALHO ===================== -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Eduardo%20Conceição&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Desenvolvedor%20em%20formação%20•%20Python%20•%20Automação%20•%20Web&descSize=18&descAlignY=58" alt="Cabeçalho" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Eduardo%20Conceição&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Estudante%20de%20Programação%20e%20IA%20•%20Python%20•%20Automação%20•%20Web&descSize=18&descAlignY=58" alt="Cabeçalho" width="100%"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=7C5CFF&center=true&vCenter=true&width=640&lines=Transformo+ideias+em+c%C3%B3digo+%F0%9F%92%A1;Foco+em+solu%C3%A7%C3%B5es+pr%C3%A1ticas+para+problemas+reais;Python+%7C+JavaScript+%7C+C%2B%2B;Construindo+minha+carreira+em+TI+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=7C5CFF&center=true&vCenter=true&width=640&lines=Transformo+ideias+em+c%C3%B3digo+%F0%9F%92%A1;Foco+em+solu%C3%A7%C3%B5es+pr%C3%A1ticas+para+problemas+reais;Python+%7C+JavaScript+%7C+C%2B%2B;Estudando+Programa%C3%A7%C3%A3o+e+Intelig%C3%AAncia+Artificial+%F0%9F%A4%96;Construindo+minha+base+para+uma+carreira+em+TI+%F0%9F%9A%80" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -28,18 +28,18 @@
 ```python
 class Eduardo:
     def __init__(self):
-        self.papel = "Estudante de Programação"
-        self.foco = ["Python", "Automação", "Web"]
-        self.objetivo = "Iniciar minha carreira na área de TI"
+        self.papel = "Estudante de Programação e Inteligência Artificial"
+        self.foco = ["Python", "IA", "Automação", "Web"]
+        self.proximo_passo = "Começar a faculdade em 2027 🎓"
         self.mentalidade = "Aprender construindo, um projeto por vez"
 
     def missao(self):
         return "Transformar ideias em código útil 🚀"
 ```
 
-Sou estudante de tecnologia, em formação como desenvolvedor, com foco em **Python** e na construção de projetos práticos. Também trabalho com **JavaScript, HTML, CSS e C++**.
+Sou estudante de **programação e inteligência artificial**, com foco em **Python** e na construção de projetos práticos. Também estudo e pratico **JavaScript, HTML, CSS e C++**.
 
-Meu objetivo é construir uma base sólida em desenvolvimento de software e automação. Cada projeto aqui é um passo concreto dessa jornada.
+Começo a faculdade no próximo ano e, até lá, sigo aprendendo na prática. Meu objetivo é construir uma base sólida em desenvolvimento de software, IA e automação para, no futuro, iniciar minha carreira na área de TI. Cada projeto aqui é um passo concreto dessa jornada.
 
 ---
 
@@ -146,6 +146,7 @@ Meu objetivo é construir uma base sólida em desenvolvimento de software e auto
 
 ## 🔭 Em desenvolvimento
 
+- 🧠 Estudos de Inteligência Artificial
 - 🤖 Automação com Python
 - 🔌 Projetos com APIs e banco de dados
 - 🧩 Evoluindo o Cogniflux e a integração com hardware
