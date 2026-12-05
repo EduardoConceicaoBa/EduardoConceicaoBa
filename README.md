@@ -115,30 +115,7 @@ Começo a faculdade no próximo ano e, até lá, sigo aprendendo na prática. Me
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=EduardoConceicaoBa&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12&count_private=true" alt="Stats"/>
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EduardoConceicaoBa&layout=compact&theme=tokyonight&hide_border=true&border_radius=12&langs_count=6" alt="Linguagens"/>
-
-<br/>
-
 <img src="https://streak-stats.demolab.com?user=EduardoConceicaoBa&theme=tokyonight&hide_border=true&border_radius=12" alt="Streak"/>
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=EduardoConceicaoBa&theme=tokyo-night&hide_border=true&area=true&radius=12" alt="Gráfico de atividade" width="100%"/>
-
-</div>
-
----
-
-## 🐍 Minhas contribuições
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EduardoConceicaoBa/EduardoConceicaoBa/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/EduardoConceicaoBa/EduardoConceicaoBa/output/github-snake.svg" />
-  <img alt="Cobrinha comendo as contribuições" src="https://raw.githubusercontent.com/EduardoConceicaoBa/EduardoConceicaoBa/output/github-snake.svg" />
-</picture>
 
 </div>
 
@@ -155,12 +132,12 @@ Começo a faculdade no próximo ano e, até lá, sigo aprendendo na prática. Me
 
 ## 🎯 Metas
 
-```text
-[██████████░░░░░░░░░░]  50%  Python avançado e POO
-[████████░░░░░░░░░░░░]  40%  APIs e banco de dados
-[██████░░░░░░░░░░░░░░]  30%  Automação de processos
-[████░░░░░░░░░░░░░░░░]  20%  Primeira vaga em TI
-```
+| Meta | Progresso | |
+|:-----|:----------|:--|
+| 🐍 Python avançado e POO | 🟪🟪🟪🟪🟪⬜⬜⬜⬜⬜ | 50% |
+| 🔌 APIs e banco de dados | 🟪🟪🟪🟪⬜⬜⬜⬜⬜⬜ | 40% |
+| 🤖 Automação de processos | 🟪🟪🟪⬜⬜⬜⬜⬜⬜⬜ | 30% |
+| 🧠 Inteligência Artificial | 🟪🟪⬜⬜⬜⬜⬜⬜⬜⬜ | 20% |
 
 ---
 
