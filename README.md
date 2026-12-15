@@ -91,23 +91,7 @@ Começo a faculdade no próximo ano e, até lá, sigo aprendendo na prática. Me
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🎁 Sistema de Cadastro (Fidelidade)</h3>
-      <p>Aplicação de console para gestão de programas de fidelidade, com <b>POO</b> e estruturas de decisão.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-      </p>
-      <a href="https://github.com/EduardoConceicaoBa/sistema-cadastro-python">🔗 Ver repositório</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>📚 Gestão de Biblioteca</h3>
-      <p>Sistema de gerenciamento de biblioteca para praticar classes, objetos, atributos e métodos.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-      </p>
-      <a href="https://github.com/EduardoConceicaoBa/Gestao-Biblioteca-Python">🔗 Ver repositório</a>
-    </td>
-  </tr>
-</table>
+
 
 ---
 
