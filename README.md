@@ -1,87 +1,120 @@
-# 👨‍💻 Eduardo Conceição
+ <div align="center">
 
-<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:238636&height=180&section=header&text=Eduardo%20Conceição&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Development%20%7C%20Python%20%7C%20Automation%20%7C%20AI&descSize=14&descAlignY=60" width="100%"/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F2937,100:475569&height=200&section=header&text=Eduardo%20Conceição&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Desenvolvimento%20de%20Software%20%7C%20Python%20%7C%20Automa%C3%A7%C3%A3o%20%7C%20IA&descSize=16&descAlignY=60" width="100%" alt="Cabeçalho"/>
+**Técnico em Mecatrônica | Estudante de Tecnologia da Informação**
 
 <a href="https://www.linkedin.com/in/eduardo-conceicao-de-barros-/">
-  <img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/>
 </a>
 <a href="https://github.com/EduardoConceicaoBa">
-  <img src="https://img.shields.io/github/followers/EduardoConceicaoBa?style=for-the-badge&logo=github&color=24292e" alt="GitHub"/>
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github&logoColor=white"/>
 </a>
 
 </div>
 
 ---
 
-## 👋 Sobre mim
+<table>
+<tr>
+<td width="65%" valign="top">
 
-Sou Técnico em Mecatrônica pela ETEC Jorge Street e estudante de Tecnologia da Informação, com interesse em desenvolvimento de software, Python, automação e Inteligência Artificial.
+## 👋 Olá, eu sou o Eduardo!
 
-Gosto de aprender colocando conhecimentos em prática, desenvolvendo projetos e buscando soluções para problemas reais.
+Sou Técnico em Mecatrônica pela ETEC Jorge Street e estudante de Tecnologia da Informação.
 
-Atualmente, estou aprimorando meus conhecimentos em programação, desenvolvimento de aplicações e tecnologias relacionadas à IA, construindo uma base sólida para iniciar minha carreira na área de tecnologia.
+Tenho interesse em desenvolvimento de software, Python, automação e Inteligência Artificial.
 
-```python
-class Eduardo:
-    def __init__(self):
-        self.formacao = "Técnico em Mecatrônica"
-        self.interesses = [
-            "Desenvolvimento de Software",
-            "Python",
-            "Automação",
-            "Inteligência Artificial"
-        ]
-        self.objetivo = "Construir uma carreira em Tecnologia da Informação"
+Gosto de transformar ideias em projetos, aprender novas tecnologias e desenvolver soluções para problemas reais.
 
-    def proposito(self):
-        return "Aprender, construir e evoluir através da prática."
-```
+**Atualmente, estou focado em:**
+
+- Desenvolvimento de aplicações com Python.
+- Construção e consumo de APIs.
+- Banco de dados e SQL.
+- Inteligência Artificial e automação.
+- Boas práticas de programação.
+
+</td>
+<td width="35%" valign="top">
+
+## 🎯 Objetivo
+
+Construir uma carreira na área de tecnologia, evoluindo constantemente como desenvolvedor.
+
+## 📍 Formação
+
+- Técnico em Mecatrônica
+- Estudante de TI
+
+## 💡 Mentalidade
+
+> Aprender, construir e evoluir através da prática.
+
+</td>
+</tr>
+</table>
 
 ---
 
 ## 🛠️ Tecnologias e ferramentas
 
-<div align="center">
+**Backend & Programming**
 
-<img src="https://skillicons.dev/icons?i=python,js,cpp,html,css,git,github,vscode&perline=8" alt="Tecnologias e ferramentas"/>
+<img src="https://skillicons.dev/icons?i=python,js,cpp&theme=dark" />
 
-</div>
+**Frontend**
 
-| Área | Conhecimentos |
-|---|---|
-| Linguagens | Python, JavaScript e C++ |
-| Desenvolvimento Web | HTML5, CSS3 e JavaScript |
-| Programação | Orientação a Objetos e lógica de programação |
-| Ferramentas | Git, GitHub e VS Code |
-| Hardware | ESP32 e integração com sistemas |
+<img src="https://skillicons.dev/icons?i=html,css&theme=dark" />
+
+**Ferramentas & Desenvolvimento**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" />
+
+**Hardware & Automação**
+
+<img src="https://img.shields.io/badge/ESP32-Embedded%20Systems-E7352C?style=flat-square&logo=espressif&logoColor=white"/>
 
 ---
 
 ## 🚀 Projetos em destaque
 
-Projetos desenvolvidos para aplicar conhecimentos de programação, explorar tecnologias e resolver problemas práticos.
+Projetos que desenvolvi para aplicar conhecimentos, explorar tecnologias e resolver problemas práticos.
 
-### 🧠 Cogniflux — Projeto de TCC
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**Tecnologia assistiva e atividades cognitivas**
+### 🧠 Cogniflux
 
-Totem desenvolvido com a proposta de auxiliar pessoas com Alzheimer por meio de atividades cognitivas e recursos interativos.
+**Tecnologia assistiva**
 
-**Tecnologias:** HTML, CSS, JavaScript e ESP32.
+Projeto de TCC: desenvolvimento de um totem interativo com atividades cognitivas para auxiliar pessoas com Alzheimer.
 
-[![Repositório](https://img.shields.io/badge/GitHub-Ver%20repositório-181717?style=for-the-badge&logo=github)](https://github.com/EduardoConceicaoBa/Cogniflux---TCC-)
+**Tecnologias:**
+
+`HTML` `CSS` `JavaScript` `ESP32`
+
+<a href="https://github.com/EduardoConceicaoBa/Cogniflux---TCC-">Ver repositório →</a>
+
+</td>
+<td width="50%" valign="top">
 
 ### 🍔 PrimeBurg Fidelity
 
-**Sistema web de fidelidade para restaurantes**
+**Sistema de fidelidade**
 
-Aplicação web interativa desenvolvida para apresentar um sistema de fidelidade, com cálculo de descontos, benefícios e validação de informações.
+Aplicação web interativa para restaurantes, com cálculo de descontos, benefícios e validação de informações.
 
-**Tecnologias:** HTML, CSS e JavaScript.
+**Tecnologias:**
 
-[![Repositório](https://img.shields.io/badge/GitHub-Ver%20repositório-181717?style=for-the-badge&logo=github)](https://github.com/EduardoConceicaoBa/PrimeBurg---Fidelity)
+`HTML` `CSS` `JavaScript`
+
+<a href="https://github.com/EduardoConceicaoBa/PrimeBurg---Fidelity">Ver repositório →</a>
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -90,47 +123,52 @@ Aplicação web interativa desenvolvida para apresentar um sistema de fidelidade
 - 🐍 Python e Programação Orientada a Objetos.
 - 🗄️ SQL e modelagem de bancos de dados.
 - 🔌 Desenvolvimento de APIs.
-- 🤖 Inteligência Artificial e automação de processos.
+- 🤖 Inteligência Artificial e automação.
 - 🧪 Testes e boas práticas de desenvolvimento.
 
 ---
 
-## 📊 Estatísticas do GitHub
+## 📊 GitHub Analytics
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=EduardoConceicaoBa&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" alt="Estatísticas do GitHub"/>
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=EduardoConceicaoBa&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github"/>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EduardoConceicaoBa&layout=compact&theme=transparent&hide_border=true" alt="Linguagens mais utilizadas"/>
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EduardoConceicaoBa&layout=compact&theme=github_dark&hide_border=true"/>
 
-<img src="https://streak-stats.demolab.com?user=EduardoConceicaoBa&theme=transparent&hide_border=true" alt="Sequência de contribuições"/>
+<img width="80%" src="https://streak-stats.demolab.com?user=EduardoConceicaoBa&theme=github-dark-blue&hide_border=true"/>
 
 </div>
 
 ---
 
-## 🎯 Objetivos
+## 🎯 Meus objetivos
 
-- Consolidar meus conhecimentos em Python e desenvolvimento de software.
-- Desenvolver projetos cada vez mais completos e bem estruturados.
-- Aprimorar minhas habilidades em APIs, bancos de dados e automação.
+- Consolidar meus conhecimentos em Python.
+- Desenvolver aplicações completas e bem estruturadas.
+- Aprimorar minhas habilidades em APIs e bancos de dados.
 - Explorar aplicações práticas de Inteligência Artificial.
-- Iniciar minha trajetória profissional na área de Tecnologia da Informação.
+- Contribuir com projetos Open Source.
+- Conquistar minha primeira oportunidade profissional em tecnologia.
 
 ---
 
-## 📫 Contato
+## 📫 Vamos nos conectar?
+
+Estou aberto a oportunidades de estágio, Jovem Aprendiz e experiências que contribuam para meu crescimento profissional.
 
 <div align="center">
 
-Estou aberto a oportunidades de Jovem Aprendiz, estágio e experiências que contribuam para meu desenvolvimento profissional na área de tecnologia.
-
 <a href="https://www.linkedin.com/in/eduardo-conceicao-de-barros-/">
-  <img src="https://img.shields.io/badge/LinkedIn-Entre%20em%20contato-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+<img src="https://img.shields.io/badge/LinkedIn-Entre%20em%20contato-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<a href="https://github.com/EduardoConceicaoBa">
+<img src="https://img.shields.io/badge/GitHub-Meus%20projetos-181717?style=for-the-badge&logo=github"/>
 </a>
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F2937,100:475569&height=100&section=footer" width="100%" alt="Rodapé"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:238636,100:0D1117&height=100&section=footer" width="100%"/>
 
 </div>
