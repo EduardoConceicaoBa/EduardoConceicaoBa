@@ -1,77 +1,48 @@
  <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:238636&height=180&section=header&text=Eduardo%20Conceição&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Development%20%7C%20Python%20%7C%20Automation%20%7C%20AI&descSize=14&descAlignY=60" width="100%"/>
+# 👋 Olá, eu sou o Eduardo!
 
-**Técnico em Mecatrônica | Estudante de Tecnologia da Informação**
+**Estudante de Tecnologia da Informação | Desenvolvimento de Software**
+
+Desenvolvimento de Software • Python • Automação • Inteligência Artificial
 
 <a href="https://www.linkedin.com/in/eduardo-conceicao-de-barros-/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 <a href="https://github.com/EduardoConceicaoBa">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GITHUB-REPOSITORIES-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </div>
 
 ---
 
-<table>
-<tr>
-<td width="65%" valign="top">
+## 👨‍💻 Sobre mim
 
-## 👋 Olá, eu sou o Eduardo!
-
-Sou Técnico em Mecatrônica pela ETEC Jorge Street e estudante de Tecnologia da Informação.
-
-Tenho interesse em desenvolvimento de software, Python, automação e Inteligência Artificial.
-
-Gosto de transformar ideias em projetos, aprender novas tecnologias e desenvolver soluções para problemas reais.
-
-**Atualmente, estou focado em:**
-
-- Desenvolvimento de aplicações com Python.
-- Construção e consumo de APIs.
-- Banco de dados e SQL.
-- Inteligência Artificial e automação.
-- Boas práticas de programação.
-
-</td>
-<td width="35%" valign="top">
-
-## 🎯 Objetivo
-
-Construir uma carreira na área de tecnologia, evoluindo constantemente como desenvolvedor.
-
-## 📍 Formação
-
-- Técnico em Mecatrônica
-- Estudante de TI
-
-## 💡 Mentalidade
-
-> Aprender, construir e evoluir através da prática.
-
-</td>
-</tr>
-</table>
+- 🎓 Técnico em Mecatrônica pela ETEC Jorge Street.
+- 💻 Estudante de Tecnologia da Informação.
+- 🐍 Estudando Python e desenvolvimento de software.
+- 🤖 Interessado em Inteligência Artificial e automação.
+- 🚀 Desenvolvendo projetos para transformar conhecimento em prática.
+- 📚 Sempre buscando aprender novas tecnologias e evoluir como desenvolvedor.
 
 ---
 
-## 🛠️ Tecnologias e ferramentas
+## 🛠️ Tecnologias que utilizo
 
 **Backend & Programming**
 
-<img src="https://skillicons.dev/icons?i=python,js,cpp&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,js,cpp&theme=dark"/>
 
 **Frontend**
 
-<img src="https://skillicons.dev/icons?i=html,css&theme=dark" />
+<img src="https://skillicons.dev/icons?i=html,css&theme=dark"/>
 
-**Ferramentas & Desenvolvimento**
+**Tools & Development**
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark"/>
 
-**Hardware & Automação**
+**Hardware**
 
 <img src="https://img.shields.io/badge/ESP32-Embedded%20Systems-E7352C?style=flat-square&logo=espressif&logoColor=white"/>
 
@@ -79,56 +50,42 @@ Construir uma carreira na área de tecnologia, evoluindo constantemente como des
 
 ## 🚀 Projetos em destaque
 
-Projetos que desenvolvi para aplicar conhecimentos, explorar tecnologias e resolver problemas práticos.
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
 ### 🧠 Cogniflux
 
-**Tecnologia assistiva**
+**Tecnologia assistiva | Projeto de TCC**
 
-Projeto de TCC: desenvolvimento de um totem interativo com atividades cognitivas para auxiliar pessoas com Alzheimer.
-
-**Tecnologias:**
+Totem interativo desenvolvido com a proposta de auxiliar pessoas com Alzheimer por meio de atividades cognitivas e recursos interativos.
 
 `HTML` `CSS` `JavaScript` `ESP32`
 
-<a href="https://github.com/EduardoConceicaoBa/Cogniflux---TCC-">Ver repositório →</a>
+[**→ Acessar repositório**](https://github.com/EduardoConceicaoBa/Cogniflux---TCC-)
 
-</td>
-<td width="50%" valign="top">
+---
 
 ### 🍔 PrimeBurg Fidelity
 
-**Sistema de fidelidade**
+**Sistema web de fidelidade para restaurantes**
 
-Aplicação web interativa para restaurantes, com cálculo de descontos, benefícios e validação de informações.
-
-**Tecnologias:**
+Aplicação web interativa com funcionalidades de cálculo de descontos, benefícios e validação de informações.
 
 `HTML` `CSS` `JavaScript`
 
-<a href="https://github.com/EduardoConceicaoBa/PrimeBurg---Fidelity">Ver repositório →</a>
-
-</td>
-</tr>
-</table>
+[**→ Acessar repositório**](https://github.com/EduardoConceicaoBa/PrimeBurg---Fidelity)
 
 ---
 
 ## 📚 Atualmente estudando
 
-- 🐍 Python e Programação Orientada a Objetos.
-- 🗄️ SQL e modelagem de bancos de dados.
-- 🔌 Desenvolvimento de APIs.
-- 🤖 Inteligência Artificial e automação.
-- 🧪 Testes e boas práticas de desenvolvimento.
+- Python e Programação Orientada a Objetos.
+- SQL e modelagem de bancos de dados.
+- Desenvolvimento de APIs.
+- Inteligência Artificial.
+- Automação de processos.
+- Testes e boas práticas de desenvolvimento.
 
 ---
 
-## 📊 GitHub Analytics
+## 📊 GitHub Statistics
 
 <div align="center">
 
@@ -142,33 +99,29 @@ Aplicação web interativa para restaurantes, com cálculo de descontos, benefí
 
 ---
 
-## 🎯 Meus objetivos
+## 🎯 Objetivos
 
-- Consolidar meus conhecimentos em Python.
-- Desenvolver aplicações completas e bem estruturadas.
-- Aprimorar minhas habilidades em APIs e bancos de dados.
-- Explorar aplicações práticas de Inteligência Artificial.
+- Aprimorar meus conhecimentos em Python.
+- Desenvolver aplicações completas.
+- Evoluir em desenvolvimento Backend.
+- Criar soluções utilizando Inteligência Artificial.
 - Contribuir com projetos Open Source.
-- Conquistar minha primeira oportunidade profissional em tecnologia.
+- Conquistar minha primeira oportunidade profissional na área de tecnologia.
 
 ---
 
-## 📫 Vamos nos conectar?
-
-Estou aberto a oportunidades de estágio, Jovem Aprendiz e experiências que contribuam para meu crescimento profissional.
+## 📫 Contato
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/eduardo-conceicao-de-barros-/">
-<img src="https://img.shields.io/badge/LinkedIn-Entre%20em%20contato-0A66C2?style=for-the-badge&logo=linkedin"/>
-</a>
+Estou aberto a oportunidades de estágio, Jovem Aprendiz e experiências na área de tecnologia.
 
-<a href="https://github.com/EduardoConceicaoBa">
-<img src="https://img.shields.io/badge/GitHub-Meus%20projetos-181717?style=for-the-badge&logo=github"/>
+<a href="https://www.linkedin.com/in/eduardo-conceicao-de-barros-/">
+<img src="https://img.shields.io/badge/LinkedIn-Entre%20em%20contato-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:238636,100:0D1117&height=100&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:238636&height=100&section=footer" width="100%"/>
 
 </div>
